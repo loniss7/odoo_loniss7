@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="report_saleorder_document_loniss7" inherit_id="sale.report_saleorder_document">
+        <xpath expr="//table[hasclass('o_main_table')]" position="before">
+            <div class="mb-3">
+                <p t-if="doc.loniss7_new_field">
+                    <strong>New Field:</strong>
+                    <span t-field="doc.loniss7_new_field"/>
+                </p>
+                <p t-else="">Поле New Field пустое!!!</p>
+            </div>
+        </xpath>
+    </template>
+</odoo>

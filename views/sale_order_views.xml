@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_order_form_loniss7" model="ir.ui.view">
+        <field name="name">sale.order.form.loniss7</field>
+        <field name="model">sale.order</field>
+        <field name="inherit_id" ref="sale.view_order_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//group[@name='order_details']/field[@name='payment_term_id']" position="after">
+                <field name="loniss7_employee_id" required="1"/>
+                <field
+                    name="loniss7_new_field"
+                    readonly="state == 'sent'"
+                    invisible="state == 'sale'"
+                />
+            </xpath>
+        </field>
+    </record>
+</odoo>
+
